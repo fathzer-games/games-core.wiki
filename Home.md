@@ -6,6 +6,7 @@ It is game agnostic, this means that, although this library was developed with t
 Here are the concepts that it manipulates and for which it provides a framework:  
 - AI engine
   - Tree search
+  - Transposition tables
   - Iterative deepening
 - [Move generators](Move-generators)
   - [Move sorter](Move-generators#move-sorter)
