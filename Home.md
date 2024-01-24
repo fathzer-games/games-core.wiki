@@ -7,9 +7,9 @@ Here are the concepts that it manipulates and for which it provides a framework:
 - AI engine
   - Tree search
   - Iterative deepening
-- Move generators
-  - Move sorter
-- Evaluation functions
-  - Static functions
-  - Incremental functions
+- [Move generators](Move-generators)
+  - [Move sorter](Move-generators#move-sorter)
+- [Evaluation functions](Evaluations-functions)
+  - [Static functions](Evaluations-functions#static-functions)
+  - [Incremental functions]](Evaluations-functions#incremental-functions)
 
