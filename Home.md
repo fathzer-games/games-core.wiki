@@ -11,5 +11,5 @@ Here are the concepts that it manipulates and for which it provides a framework:
   - [Move sorter](Move-generators#move-sorter)
 - [Evaluation functions](Evaluations-functions)
   - [Static functions](Evaluations-functions#static-functions)
-  - [Incremental functions]](Evaluations-functions#incremental-functions)
+  - [Incremental functions](Evaluations-functions#incremental-functions)
 
