@@ -4,6 +4,10 @@ In this library, the estimation is represented by an integer. It is recommended,
 The default win score returned by the ```com.fathzer.games.ai.evaluation.Evaluator``` complies with this advice.
 
 # Static functions
-A static evaluator is the simplest kind of evaluators. It evaluates the position represented by a [move generator](Move-generators) that is passed to its ```evaluate``` method. It is usually stateless and thread safe, so quite easy to develop. In the other hand it could be far slower than [incremental evaluation functions](#Incremental-functions)
+A static evaluator is the simplest kind of evaluators. It evaluates the position represented by a [move generator](Move-generators) that is passed to its ```evaluate``` method. It is usually stateless and thread safe, so quite easy to develop. In the other hand it could be far slower than [incremental evaluation functions](#Incremental-functions).
+
+The ```com.fathzer.games.StaticEvaluator``` interface implements the appropriate behavior of most of the ```com.fathzer.games.ai.evaluation.Evaluator``` interface and let you implements the only relevant method: ```int evaluate(B board)```.
 
 # Incremental functions
+
+# Zero-sum games
