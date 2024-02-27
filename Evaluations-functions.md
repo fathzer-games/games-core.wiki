@@ -1,6 +1,6 @@
 An evaluation function is a function used to estimate the value or goodness of a position (usually at a leaf or terminal node) in the game tree.
 
-In this library, the estimation is represented by an integer. It is recommended, but not mandatory, to have evaluations able to be coded by a short (It made it compact enough for storage in [transposition tables](AI-engines#transposition-tables), and usually, precise enough to get a good evaluation accuracy.
+In this library, the estimation is represented by an integer. It is recommended, but not mandatory, to have evaluations able to be coded by a short (It makes it compact enough for storage in [transposition tables](AI-engines#transposition-tables), and usually, precise enough to get a good evaluation accuracy.
 The default win score returned by the ```com.fathzer.games.ai.evaluation.Evaluator``` complies with this advice.
 
 # Static functions
@@ -9,5 +9,10 @@ A static evaluator is the simplest kind of evaluators. It evaluates the position
 The ```com.fathzer.games.StaticEvaluator``` interface implements the appropriate behavior of most of the ```com.fathzer.games.ai.evaluation.Evaluator``` interface and let you implements the only relevant method: ```int evaluate(B board)```.
 
 # Incremental functions
+Unlike static evaluator, the incremental evaluator maintains a state of the evaluation by being informed of the moves played during the game.  
+These evaluators are, for games where the situation evolves slowly (chess, for example), much faster than static evaluators, at the cost of greater complexity of their code.  
+The ```com.fathzer.games.ai.evaluation.Evaluator``` interface describes the methods an incremental evaluator have to implement.
 
 # Zero-sum games
+A lot of games like chess, reversi, etc... are [zero sum games](https://en.wikipedia.org/wiki/Zero-sum_game). This means an advantage for one side is equals to a loss for the other. In other words, the evaluation of a position from a player point of view is the negation of the evaluation from its opponent point of view.  
+The ```com.fathzer.games.ai.evaluation.ZeroSumEvaluator``` interface simplifies the evaluator's by letting the developer only code the evaluation from the white player point of view and negate the result when required.
