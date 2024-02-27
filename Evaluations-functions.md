@@ -16,3 +16,11 @@ The ```com.fathzer.games.ai.evaluation.Evaluator``` interface describes the meth
 # Zero-sum games
 A lot of games like chess, reversi, etc... are [zero sum games](https://en.wikipedia.org/wiki/Zero-sum_game). This means an advantage for one side is equals to a loss for the other. In other words, the evaluation of a position from a player point of view is the negation of the evaluation from its opponent point of view.  
 The ```com.fathzer.games.ai.evaluation.ZeroSumEvaluator``` interface simplifies the evaluator's by letting the developer only code the evaluation from the white player point of view and negate the result when required.
+
+# Horizon effect & Quiescence search
+The AI algorithms based on moves tree exploration evaluate positions reached after a fixed number of moves. This number of moves, or depth, is like a horizon beyond which the algorithm is blind. Unfortunately, it leads to evaluate positions that are greatly unstable (imagine in chess a position where your queen is about to be taken), and to get inaccurate evaluation. This problem is known as the [horizon effect](https://en.wikipedia.org/wiki/Horizon_effect).
+
+In order to mitigate this effect, we can implement [quiescence search](https://en.wikipedia.org/wiki/Quiescence_search).  
+The ```com.fathzer.games.ai.Negamax``` AI allows the developer to define a ```com.fathzer.games.ai.QuiesceEvaluator``` that is free to explore deeper the position it considers as unstable.  
+As this extra exploration is clearly game dependent, this library does not provide any implementation of this class (By default, the one used by the Negamax implementation considers all positions as stable and directly makes the evaluation).
+
