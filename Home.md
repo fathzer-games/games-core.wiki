@@ -5,9 +5,9 @@ It is game agnostic, this means that, although this library was developed with t
 
 Here are the concepts that it manipulates and for which it provides a framework:  
 - [AI engine](AI-engines)
-  - Tree search
+  - [Minimax implementations](AI-engines#minimax-implementations)
   - [Transposition tables](AI-engines#transposition-tables)
-  - Iterative deepening
+  - [Iterative deepening](AI-engines#iterative-deepening)
 - [Move generators](Move-generators)
   - [Move sorter](Move-generators#move-sorter)
 - [Evaluation functions](Evaluations-functions)
