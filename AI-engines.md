@@ -5,7 +5,6 @@ TODO
 # Minimax implementations
 ## Minimax & AlphaBeta
 ## Negamax
-### Quiesce policy
 
 # Transposition tables
 ## Transposition table policy
